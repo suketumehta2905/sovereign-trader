@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sovereign-trader/static/css/main.86c409ac.css",
+    "main.js": "/sovereign-trader/static/js/main.0f25efcc.js",
+    "index.html": "/sovereign-trader/index.html",
+    "main.86c409ac.css.map": "/sovereign-trader/static/css/main.86c409ac.css.map",
+    "main.0f25efcc.js.map": "/sovereign-trader/static/js/main.0f25efcc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86c409ac.css",
+    "static/js/main.0f25efcc.js"
+  ]
+}
